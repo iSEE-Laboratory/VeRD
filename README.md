@@ -12,13 +12,15 @@ Python 3.10 is recommended. Install PyTorch and torchvision for your platform, t
 python -m pip install -r requirements.txt
 ```
 
-## Pretrained checkpoint
+## Pretrained checkpoints
 
-| Model | Download |
-|---|---|
-| VeRD (500K updates) | [Google Drive](https://drive.google.com/file/d/1pZ4fKFfoIoBIEcDu249gUBx371Xy_vPn/view?usp=drive_link) |
+| Model | Checkpoint | Download |
+|---|---|---|
+| VeRD (500K, paper model) | `verd_main_500k.pth` | [Google Drive](https://drive.google.com/file/d/1pZ4fKFfoIoBIEcDu249gUBx371Xy_vPn/view?usp=drive_link) |
+| VeRD (300K, intermediate) | `verd_300k.pth` | [Google Drive](https://drive.google.com/file/d/14uHPskQeF7mUGoUtr-xRwNStWTdAJeT1/view?usp=drive_link) |
+| VeRD (200K, intermediate) | `verd_200k.pth` | [Google Drive](https://drive.google.com/file/d/14BBTBZWtABxwiHF4aryCEFGJ6-UoAykR/view?usp=drive_link) |
 
-Download the checkpoint and save it as `weights/verd_main_500k.pth`. Keep the paper configuration unchanged.
+Download a checkpoint into `weights/`. The 500K checkpoint is the paper model; intermediate checkpoints are provided for convenience. To use either intermediate checkpoint, change the `--checkpoint` path below. Keep the model configuration unchanged.
 
 ## Inference
 
