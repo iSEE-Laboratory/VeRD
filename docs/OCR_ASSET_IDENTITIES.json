@@ -1,0 +1,14 @@
+{
+  "easyocr": {
+    "model_files": [
+      "craft_mlt_25k.pth",
+      "english_g2.pth"
+    ]
+  },
+  "paddleocrv6": {
+    "detector_model_name": "PP-OCRv6_medium_det",
+    "recognizer_model_name": "PP-OCRv6_medium_rec",
+    "engine": "transformers"
+  },
+  "third_party_weights_bundled": false
+}

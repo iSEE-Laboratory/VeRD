@@ -1,0 +1,7 @@
+-r requirements.txt
+easyocr
+paddleocr
+paddlex
+transformers
+safetensors
+# Consult docs/EVALUATION.md for exact frozen model identities.

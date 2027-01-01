@@ -1,0 +1,37 @@
+{
+  "cpu_model_check": {
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "packages": {
+      "torch": "2.11.0.dev20260125+cu128",
+      "torchvision": "0.25.0.dev20260125+cu128",
+      "numpy": "2.2.6",
+      "Pillow": "12.2.0",
+      "pandas": "2.3.3",
+      "pyarrow": "21.0.0",
+      "PyYAML": "6.0.2",
+      "easyocr": "1.7.2",
+      "paddleocr": "3.5.0",
+      "paddlex": "3.5.2",
+      "safetensors": "0.8.0",
+      "scikit-image": "0.25.2"
+    }
+  },
+  "available_canonical_ocr_environment": {
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "torchvision": "0.26.0+cu128",
+      "numpy": "2.2.6",
+      "Pillow": "12.2.0",
+      "pandas": "2.3.3",
+      "pyarrow": "21.0.0",
+      "PyYAML": "6.0.2",
+      "easyocr": "1.7.2",
+      "paddleocr": "3.5.0",
+      "paddlex": "3.5.2",
+      "transformers": "5.12.1",
+      "safetensors": "0.8.0",
+      "scikit-image": "0.25.2"
+    }
+  }
+}

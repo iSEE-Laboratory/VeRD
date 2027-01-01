@@ -1,0 +1,10 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+Pillow>=9.3
+PyYAML
+pandas
+pyarrow
+tqdm
+opencv-python
+scikit-image

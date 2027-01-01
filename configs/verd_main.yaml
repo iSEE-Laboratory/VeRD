@@ -1,0 +1,93 @@
+name: RM_EAC_A1_SCALE_GATE_ORIGINAL_ATTN_NOFLIP_SEED1234
+distributed: false
+seed: 1234
+train_dataset:
+  dataset_name: full_dataset_v1_eac_a1_scale_gate_100_300_500_seed1234
+  root: data/benchmark/full_dataset_v1
+  split: train
+  limit: null
+  corrupted_dir: data/benchmark/full_dataset_v1/images/train
+  gt_dir: data/benchmark/full_dataset_v1/images/train_clean
+  resolution:
+  - 64
+  - 256
+  batch_size: 8
+  num_workers: 4
+  use_shuffle: true
+  augment_flip: false
+val_dataset:
+  input_dir: null
+  output_dir: null
+  resolution:
+  - 64
+  - 256
+gpu_ids:
+- 0
+model:
+  beta_schedule:
+    train:
+      linear_end: 0.01
+      linear_start: 1.0e-06
+      n_timestep: 2000
+      schedule: linear
+    val:
+      linear_end: 0.01
+      linear_start: 1.0e-06
+      n_timestep: 2000
+      schedule: linear
+  diffusion:
+    channels: 3
+    conditional: true
+    image_size:
+    - 64
+    - 256
+    sampling_timesteps: 1
+  finetune_norm: false
+  unet:
+    attn_res:
+    - 16
+    attention_mode: external
+    channel_multiplier:
+    - 1
+    - 2
+    - 4
+    - 8
+    - 8
+    dropout: 0.2
+    in_channel: 6
+    inner_channel: 64
+    out_channel: 3
+    res_blocks: 2
+    true_controlnet:
+      control_source: corrupted
+      condition_channels: 3
+      gate_init: 1.0
+      gate_mode: per_scale
+  which_model_G: sr3_true_controlnet
+path:
+  log: results/gsdm_phase0b_ablation/eac_controlnet_paths_20260702/a1_scale_gate_seed1234
+  results: results/gsdm_phase0b_ablation/eac_controlnet_paths_20260702/a1_scale_gate_seed1234/results
+  resume_state: null
+  tb_logger: results/gsdm_phase0b_ablation/eac_controlnet_paths_20260702/a1_scale_gate_seed1234/tb_logger
+  SPM_pretrain: null
+phase: train
+SPM_cum: 32
+train:
+  ema_scheduler:
+    ema_decay: 0.9999
+    step_start_ema: 5000
+    update_ema_every: 1
+  n_iter: 500000
+  optimizer:
+    lr: 0.0001
+    type: adam
+  print_freq: 500
+  save_checkpoint_freq: 100000
+  val_freq: 100000
+  n_validation_images: 8
+SPM_pretrain: null
+SPM:
+  heads: []
+  cum: 32
+  condition_repeat: 1
+  pretrain: null
