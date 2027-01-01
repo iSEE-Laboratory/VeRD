@@ -36,7 +36,7 @@ Use `--device cpu` for CPU inference. The input is resized to 256×64 RGB.
 
 ## Dataset
 
-OTR-Bench: [Hugging Face](https://huggingface.co/datasets/xuancx/OTR-Bench) · [ModelScope](https://modelscope.cn/datasets/xuancx/OTR-Bench). Access to these review repositories is pending public release and source-specific data terms apply.
+OTR-Bench: [ModelScope](https://modelscope.cn/datasets/xuancx/OTR-Bench-L) (public) · [Hugging Face](https://huggingface.co/datasets/xuancx/OTR-Bench) (mirror pending public release). The dataset is intended for non-commercial academic research; see the dataset card for source-specific terms and attribution.
 
 | Split | OTR-Bench-L | OTR-Bench-S |
 |---|---:|---:|
