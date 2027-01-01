@@ -2,19 +2,13 @@
 
 <h2>VeRD: Visible-Evidence Routing Diffusion for Occluded Text Restoration</h2>
 
-<a href="https://github.com/wzj-xuancx">Zi-Jun Wang</a> &nbsp;·&nbsp;
-<a href="https://github.com/Yu-Lin1">Yu Lin</a> &nbsp;·&nbsp;
-Zhilin Zhao
+<a href="https://github.com/wzj-xuancx">Zi-Jun Wang</a> &nbsp;·&nbsp; <a href="https://github.com/Yu-Lin1">Yu Lin</a> &nbsp;·&nbsp; Zhilin Zhao
 
 iSEE Laboratory · Sun Yat-sen University
 
 <h3>AAAI 2027</h3>
 
-[![Paper](https://img.shields.io/badge/Paper-Coming%20soon-lightgrey)](#-citation)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-OTR--Bench-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/xuancx/OTR-Bench)
-[![ModelScope](https://img.shields.io/badge/ModelScope-OTR--Bench-6745E5)](https://modelscope.cn/datasets/xuancx/OTR-Bench-L)
-[![Checkpoints](https://img.shields.io/badge/Checkpoints-Google%20Drive-4285F4?logo=googledrive&logoColor=white)](#-pretrained-checkpoints)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Paper](https://img.shields.io/badge/Paper-Coming%20soon-lightgrey)](#-citation) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-OTR--Bench-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/xuancx/OTR-Bench) [![ModelScope](https://img.shields.io/badge/ModelScope-OTR--Bench-6745E5)](https://modelscope.cn/datasets/xuancx/OTR-Bench-L) [![Checkpoints](https://img.shields.io/badge/Checkpoints-Google%20Drive-4285F4?logo=googledrive&logoColor=white)](#-pretrained-checkpoints) [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 </div>
 
